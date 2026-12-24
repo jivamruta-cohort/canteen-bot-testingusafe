@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Meena",
+    "ask": "hi",
+    "wanted": "Hello, and the name you gave your bot (I am ...)",
+    "want": {
+      "must": [
+        "I am"
+      ],
+      "never": [
+        "from the starter"
+      ]
+    }
+  }
+]

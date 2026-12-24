@@ -1,0 +1,82 @@
+{
+  "code": "m1-workshop",
+  "title": "Mission 1: Your first change",
+  "where": "In the project, you use these same tools every day.",
+  "watch": [
+    "bot.py"
+  ],
+  "next": "Go back to the portal. Your first checks are running.",
+  "line": {
+    "call": "bot:greet",
+    "customers": []
+  },
+  "steps": [
+    {
+      "id": "connect",
+      "kind": "connect",
+      "title": "Connect Madhu to your portal account",
+      "body": "You do this once. It lets the portal follow your steps, and lets you ask Madhu questions here.<br>1. Click the <b>+</b> in the terminal panel to open a second terminal. Keep Madhu running in this one.<br>2. In the new terminal, type the command below. It prints a link.<br>3. Hold Ctrl and click the link. The portal opens and shows a short code. Click <b>Confirm</b>.<br>This step finishes by itself once you confirm.",
+      "cmd": "python madhu.py connect"
+    },
+    {
+      "id": "look-around",
+      "kind": "hunt",
+      "title": "Look around your repo",
+      "body": "In your second terminal, type <code>dir</code> on Windows, or <code>ls</code> on Mac or Linux. It lists the files in this folder.",
+      "prompt": "Which file holds the menu?",
+      "accept": [
+        "menu.json"
+      ],
+      "retry": "Not that one. Look for the file with menu in its name."
+    },
+    {
+      "id": "predict-greeting",
+      "kind": "predict",
+      "title": "Predict first",
+      "body": "Open <code>bot.py</code> and read line 5. What will your bot say when someone says hi?",
+      "options": [
+        "Hello from the starter.",
+        "Hi!",
+        "Nothing"
+      ],
+      "answer": "Hello from the starter.",
+      "run": "import bot; print(bot.greet())",
+      "explain": "The bot says whatever GREETING holds. Reading code told you what it would do, before you ran it."
+    },
+    {
+      "id": "change-greeting",
+      "kind": "write",
+      "title": "Give your bot a name",
+      "body": "Your bot still says the words it came with. Change the text on line 5 so it says hello and its name. Pick any name you like, and write it like this: <code>Hello! I am Canteen Bot.</code> Then press Ctrl+S to save. Madhu checks your code the moment you save.",
+      "file": "bot.py",
+      "at": 5,
+      "goal": 1,
+      "hints": [
+        "Look at line 5. Which part is the text the bot says?",
+        "Keep the double quotes. Change only the words between them.",
+        "Nearly there: make line 5 read GREETING = \"Hello! I am ____.\" and put your bot's name in the blank."
+      ],
+      "well_done": "Your bot has a name. You just changed a real program.",
+      "answer": {
+        "code": "GREETING = \"Hello! I am Canteen Bot.\"",
+        "why": "GREETING holds the text your bot says. The words between the double quotes are that text, so changing them changes what the bot says. Any name works, as long as it comes after the words I am."
+      }
+    },
+    {
+      "id": "commit",
+      "kind": "git",
+      "git": "committed",
+      "title": "Make your first commit",
+      "body": "A commit is a save point in your project's history. Git needs to know two things: which files to save, and a short note about why. Type these in your second terminal:",
+      "cmd": "git add .\ngit commit -m \"Give my bot a name\""
+    },
+    {
+      "id": "push",
+      "kind": "git",
+      "git": "pushed",
+      "title": "Send it to GitHub",
+      "body": "Until now your work is only on your laptop. Push sends it to GitHub, where the portal and your mentor can see it.",
+      "cmd": "git push"
+    }
+  ]
+}
