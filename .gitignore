@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+# Madhu's memory and sign-in stay on this machine. Mission steps in .madhu/packs/ are committed.
+# canteen.db is built from raw/ by pipeline.py, so it is never committed.
+.madhu/state.json
+.madhu/state.json.tmp
+.madhu/snap/
+.madhu/token
+.madhu/config.json
+canteen.db

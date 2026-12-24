@@ -1,0 +1,28 @@
+name: Checks
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  customers:
+    name: Customer Line
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q -r requirements.txt
+      - name: Official tests
+        run: python -m pytest -q
+      - name: Serve every customer
+        if: always()
+        run: python -m madhukit.ci_report
+        env:
+          GITHUB_HEAD_REF: ${{ github.head_ref }}

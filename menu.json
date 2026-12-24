@@ -1,0 +1,13 @@
+[
+  {"name": "Tea", "price": 10},
+  {"name": "Samosa", "price": 15},
+  {"name": "  MASALA Dosa ", "price": 60},
+  {"name": "IDLI", "price": 30},
+  {"name": "Vada Pav", "price": 25},
+  {"name": "Filter Coffee", "price": 20},
+  {"name": "Lemon Rice", "price": 45},
+  {"name": "Paneer Roll", "price": 70},
+  {"name": "Ghee Roast   Dosa", "price": 80},
+  {"name": "Masala Chai", "price": 15},
+  {"name": "Biryani", "price": 90}
+]
