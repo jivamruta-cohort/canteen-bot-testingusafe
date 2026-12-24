@@ -1,1 +1,26 @@
-{"name": "Canteen Bot", "personality": "Friendly", "dishes": []}
+{
+  "name": "Canteen Bot",
+  "personality": "Friendly",
+  "dishes": [
+    {
+      "name": "Kesari Bath",
+      "price": 35
+    },
+    {
+      "name": "Mysore Pak",
+      "price": 40
+    },
+    {
+      "name": "Bisi Bele Bath",
+      "price": 55
+    },
+    {
+      "name": "Badam Milk",
+      "price": 30
+    },
+    {
+      "name": "Pongal",
+      "price": 38
+    }
+  ]
+}
